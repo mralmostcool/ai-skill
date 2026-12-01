@@ -66,7 +66,7 @@ echo '{"tool_name":"Bash","tool_input":{"command":"rm -rf /"}}' | python3 .agent
 
 - **Rules**: `.agents/rules/global-conventions.md`, `.agents/rules/code-quality.md`
 - **Skills**: `.agents/skills/example-migration/SKILL.md`
-- **Sub-agents**: `.agents/agents/codebase-explorer.md`, `.agents/agents/security-auditor.md`
+- **Sub-agents**: `.agents/agents/agent-creator.md`, `.agents/agents/hook-creator.md`, `.agents/agents/rule-creator.md`, `.agents/agents/skill-creator.md`, `.agents/agents/workflow-creator.md`
 - **Workflows**: `.agents/workflows/ship-feature.md`
 - **Hooks**: `.agents/hooks/pre-bash-guard.py`, `.agents/hooks/post-edit-lint.sh`
 - **Handbook**: `instructions/00-architecture-overview.md` through `instructions/11-compound-ai-and-model-routing.md`
